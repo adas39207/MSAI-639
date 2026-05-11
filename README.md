@@ -1,2 +1,2 @@
 # MSAI-639
-Artificial Intelligence for Human-Computer Interaction COurse
+Artificial Intelligence for Human-Computer Interaction Course
