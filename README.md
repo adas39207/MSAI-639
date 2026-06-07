@@ -31,3 +31,8 @@ To run this project locally, ensure you have the following installed:
 ```bash
 git clone <your-github-repo-url>
 cd MSAI631_Chatbot
+
+## Create and activate a Conda environment
+```bash
+conda create --name MSAI631_HF_Gradio python=3.12
+conda activate MSAI631_HF_Gradio
