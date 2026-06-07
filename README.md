@@ -33,8 +33,31 @@ git clone <your-github-repo-url>
 cd MSAI631_Chatbot
 ```
 
-## Create and activate a Conda environment
+**2. Create and activate a Conda environment:**
 ```bash
 conda create --name MSAI631_HF_Gradio python=3.12
 conda activate MSAI631_HF_Gradio
 ```
+**3. Install dependencies:**
+```bash
+pip install transformers torch gradio
+```
+
+## Usage
+To launch the chatbot, execute the main Python script from your terminal:
+```bash
+python app.py
+```
+
+Upon execution, the script will download the pre-trained Blenderbot weights (on the first run) and launch a local web server.
+
+Open your web browser and navigate to the provided local URL (typically http://127.0.0.1:7860) to interact with the bot.
+
+## Project Structure
+app.py: The core application logic, including model initialization, tokenization, response generation, and Gradio UI configuration.
+
+.gitignore: Configured to exclude heavy environment files (venv/), Python cache (__pycache__/), and IDE configurations (.idea/).
+
+## Author
+Ayan Das, University of the Cumberlands
+**MSAI 631:** Artificial Intelligence for Human-Computer Interaction
