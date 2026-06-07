@@ -59,5 +59,5 @@ Open your web browser and navigate to the provided local URL (typically http://1
 - **.gitignore:** Configured to exclude heavy environment files (venv/), Python cache (__pycache__/), and IDE configurations (.idea/).
 
 ## Author
-Ayan Das, University of the Cumberlands
-**MSAI 631:** Artificial Intelligence for Human-Computer Interaction
+- Ayan Das, University of the Cumberlands
+- **MSAI 631:** Artificial Intelligence for Human-Computer Interaction
