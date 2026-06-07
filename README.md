@@ -54,9 +54,9 @@ Upon execution, the script will download the pre-trained Blenderbot weights (on 
 Open your web browser and navigate to the provided local URL (typically http://127.0.0.1:7860) to interact with the bot.
 
 ## Project Structure
-app.py: The core application logic, including model initialization, tokenization, response generation, and Gradio UI configuration.
+- **app.py:** The core application logic, including model initialization, tokenization, response generation, and Gradio UI configuration.
 
-.gitignore: Configured to exclude heavy environment files (venv/), Python cache (__pycache__/), and IDE configurations (.idea/).
+- **.gitignore:** Configured to exclude heavy environment files (venv/), Python cache (__pycache__/), and IDE configurations (.idea/).
 
 ## Author
 Ayan Das, University of the Cumberlands
