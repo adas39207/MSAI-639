@@ -1,4 +1,4 @@
-# MSAI 631 AI Chatbot
+# MSAI-631 AI Chatbot Project
 
 A modern, interactive conversational agent built as a prototype for human-computer interaction research. This project replaces traditional legacy chatbot frameworks with a state-of-the-art machine learning stack, utilizing Hugging Face Transformers and a Gradio web interface.
 
