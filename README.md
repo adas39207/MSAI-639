@@ -53,15 +53,6 @@ Upon execution, the script will download the pre-trained Blenderbot weights (on 
 
 Open your web browser and navigate to the provided local URL (typically http://127.0.0.1:7860) to interact with the bot.
 
-## Project Structure
-- **app.py:** The core application logic, including model initialization, tokenization, response generation, and Gradio UI configuration.
-
-- **.gitignore:** Configured to exclude heavy environment files (venv/), Python cache (__pycache__/), and IDE configurations (.idea/).
-
-## Author
-- Ayan Das, University of the Cumberlands
-- **MSAI 631:** Artificial Intelligence for Human-Computer Interaction
-
 
 # Intelligent Recommendation Agent
 
@@ -80,3 +71,15 @@ To run this project, you will need Python 3.8+ and the following libraries insta
 
 ```bash
 pip install tensorflow pandas numpy gradio
+```
+
+## Project Structure
+- **app.py:** The core application logic, including model initialization, tokenization, response generation, and Gradio UI configuration
+- **app_with_ai.py:** The core AI logic, including model initialization, response generation, and Gradio UI configuration.
+- **chatbot_recommender.py:** The core recommender logic, including model initialization, response generation, and Gradio UI configuration.
+
+- **.gitignore:** Configured to exclude heavy environment files (venv/), Python cache (__pycache__/), and IDE configurations (.idea/).
+
+## Author
+- Ayan Das, University of the Cumberlands
+- **MSAI 631:** Artificial Intelligence for Human-Computer Interaction
