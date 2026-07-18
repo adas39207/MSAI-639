@@ -61,3 +61,22 @@ Open your web browser and navigate to the provided local URL (typically http://1
 ## Author
 - Ayan Das, University of the Cumberlands
 - **MSAI 631:** Artificial Intelligence for Human-Computer Interaction
+
+
+# Intelligent Recommendation Agent
+
+A hybrid, deep-learning-powered recommendation system exposed through a conversational interface. This project demonstrates how to implement modern matrix factorization techniques while handling common Human-Computer Interaction (HCI) challenges like the "cold-start" problem.
+
+## Features
+
+*   **Deep Learning Collaborative Filtering:** Utilizes TensorFlow and neural embeddings to learn hidden features of users and items, providing personalized recommendations based on historical behavior.
+*   **Cold-Start Mitigation:** Automatically detects new users who lack behavioral data and pivots to a Content-Based Filtering strategy (asking for preferred genres) to ensure immediate utility.
+*   **Conversational UI:** Replaces traditional static data outputs with an interactive, stateful chat interface built with Gradio.
+*   **In-Memory Mock Data:** Includes a lightweight, self-contained mock dataset (simulating a MovieLens-style database) so the app can be run immediately without external database connections.
+
+## Prerequisites
+
+To run this project, you will need Python 3.8+ and the following libraries installed:
+
+```bash
+pip install tensorflow pandas numpy gradio
